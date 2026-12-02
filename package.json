@@ -1,0 +1,16 @@
+{
+  "name": "orbit",
+  "version": "1.0.0",
+  "description": "Orbit — трекер игрового времени и сайтов",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "build": "electron-builder --win --publish never" },
+  "dependencies": { "active-win": "^8.2.1", "ps-list": "^8.1.1" },
+  "devDependencies": { "electron": "^31.0.0", "electron-builder": "^24.13.3" },
+  "build": {
+    "appId": "app.orbit.tracker",
+    "productName": "Orbit",
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
+    "asarUnpack": ["node_modules/active-win/**"]
+  }
+}
